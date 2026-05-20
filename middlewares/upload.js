@@ -5,7 +5,8 @@ import cloudinary from "../config/cloudinary.js";
 const storage = new CloudinaryStorage({
   cloudinary,
   params: async (req, file) => ({
-    folder: "collections",
+    folder: "collections-dentica",
+    resource_type: "image",
     allowed_formats: ["jpg", "png", "jpeg", "jfif", "webp"],
   }),
 });

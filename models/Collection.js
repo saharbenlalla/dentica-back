@@ -7,6 +7,10 @@ const collectionSchema = new mongoose.Schema(
       required: true,
       trim: true,
     },
+    price: {
+      type: String,
+      required: true,
+    },
 
     description: {
       type: String,
@@ -15,7 +19,7 @@ const collectionSchema = new mongoose.Schema(
 
     image: {
       type: String,
-      required: true, // URL ou path image
+      required: true, 
     },
   },
   { timestamps: true }
